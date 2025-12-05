@@ -1,0 +1,24 @@
+{
+  "name": "real-time-chatbot",
+  "version": "1.0.0",
+  "description": "this is a real time chat application created with nodejs and ejs",
+  "main": "app.js",
+  "author": "M A Noman",
+  "scripts": {
+    "start": "set NODE_ENV=development && nodemon app.js",
+    "prod": "set NODE_ENV=production && node app.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.1",
+    "http-errors": "^2.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "multer": "^2.0.2"
+  }
+}
